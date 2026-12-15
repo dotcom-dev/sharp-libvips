@@ -15,7 +15,7 @@
   },
   "preferUnplugged": true,
   "publishConfig": {
-    "registry": "https://npm.pkg.github.com/"
+    "registry": "https://europe-west1-npm.pkg.dev/gowish-devx/npm-packages/"
   },
   "files": [
     "include",
